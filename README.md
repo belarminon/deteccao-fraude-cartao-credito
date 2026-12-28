@@ -79,7 +79,7 @@ deteccao-fraude-cartao-credito/
 ## 7. Como Executar Localmente (Windows / PowerShell)
 
 ```powershell
-git clone <url-do-seu-repositorio>
+git clone https://github.com/belarminon/deteccao-fraude-cartao-credito.git
 cd deteccao-fraude-cartao-credito
 .\scripts\setup.ps1
 ```
